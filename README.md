@@ -1,2 +1,3 @@
-# generative-downscaling-climtip
-Repository for the code used for bias correction and downscaling for the ClimTip simulations
+# ClimTip-GML: global bias-corrected and downscaled dataset for assessing impacts of climate tipping events
+
+Code coming soon..
